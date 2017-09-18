@@ -51,7 +51,7 @@ updated_at      | datetime  | not null
 + `user_id` references `users`
 + `answer_id` references `answers`
 
-### topics
+### `topics`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
