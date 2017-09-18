@@ -9,4 +9,4 @@ Welcome to the query wiki!
 + [Routes]()
 + [Sample State]()
 + [Component Hierarchy]()
-+ [Wireframes]()
++ [Wireframes](https://github.com/PriyaG88/query/wiki/Wireframes)
