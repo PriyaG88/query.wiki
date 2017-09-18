@@ -8,5 +8,5 @@ Welcome to the query wiki!
 + [Database schema](https://github.com/PriyaG88/query/wiki/Schema)
 + [Routes](https://github.com/PriyaG88/query/wiki/Routes)
 + [Sample State]()
-+ [Component Hierarchy]()
++ [Component Hierarchy](https://github.com/PriyaG88/query/wiki/Component-Hierarchy)
 + [Wireframes](https://github.com/PriyaG88/query/wiki/Wireframes)
