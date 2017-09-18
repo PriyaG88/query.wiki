@@ -36,8 +36,8 @@
 + `/signup`
 + `/login`
 + `/users/id` - User profile (and Answer index)
-+ `/users/id/questions` - Question index
-+ `/users/id/topics` - Topic index (followed by user)
++ `/users/questions` - Question index
++ `/users/topics` - Topic index (followed by user)
 + `/questions/new` - Create new question
 + `/questions/id/edit` - Edit a question
 
