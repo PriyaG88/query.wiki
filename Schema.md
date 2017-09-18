@@ -50,3 +50,10 @@ created_at      | datetime  | not null
 updated_at      | datetime  | not null
 + `user_id` references `users`
 + `answer_id` references `answers`
+
+### topics
+
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+name            | string    | not null
