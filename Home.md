@@ -4,7 +4,7 @@ Welcome to the query wiki!
 
 [Query Heroku]()
 
-+ [MVP]()
++ [MVP](https://github.com/PriyaG88/query/wiki/MVP-List)
 + [Database schema]()
 + [Routes]()
 + [Sample State]()
