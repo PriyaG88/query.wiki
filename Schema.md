@@ -6,7 +6,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
 name            | string    | not null
-email           | string    | not null, unique, indexed
+email           | email     | not null, unique, indexed
 image_url       | string    | 
 password_digest | string    | not null
 session_token   | string    | not null, indexed, unique
