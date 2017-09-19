@@ -30,7 +30,7 @@ updated_at      | datetime  | not null
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-body            | string    | not null
+body            | text      | not null
 user_id         | integer   | not null, foreign key
 question_id     | integer   | not null, foreign key
 created_at      | datetime  | not null
