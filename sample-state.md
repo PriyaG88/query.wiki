@@ -6,14 +6,14 @@
     users: {
       1: {
         id: 1,
-        name: "Hermione Granger",
+        username: "Hermione Granger",
         image_url: "http://google.com/image_of_the_worlds_largest_library"
       }
     },
    session: {
     currentUser: {
       id: 1,
-      name: "Hermione Granger",
+      username: "hermione_granger1",
       image_url: "http://google.com/image_of_the_worlds_largest_library"
       email: "Hermione@ministryofmagic.com"
     }
