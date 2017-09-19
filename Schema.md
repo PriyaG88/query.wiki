@@ -58,7 +58,7 @@ column name     | data type | details
 id              | integer   | not null, primary key
 name            | string    | not null
 
-### 'followed topics'
+### `followed topics`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
