@@ -65,3 +65,5 @@ column name     | data type | details
 id              | integer   | not null, primary key
 user_id         | integer   | not null
 topic_id        | integer   | not null
++ `user_id` references `users`
++ `topic_id` references `topics`
