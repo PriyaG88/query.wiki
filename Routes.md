@@ -16,16 +16,16 @@
 + `DELETE api/questions/id` - Delete a question
 
 ### `answers`
-+ `GET api/questions/id/answers` - Index view of all answers for a question
-+ `POST api/questions/id/answers` - Create an answer
-+ `GET api/questions/id/answers/answer_id` - Show view of an answer
-+ `PATCH api/questions/id/answers/answer_id` - Edit an answer
-+ `DELETE api/questions/id/answers/answer_id` - Delete an answer
++ `GET api/answers` - Index view of all answers for a question
++ `POST api/answers` - Create an answer
++ `GET api/answers/answer_id` - Show view of an answer
++ `PATCH api/answers/answer_id` - Edit an answer
++ `DELETE api/answers/answer_id` - Delete an answer
 
 ### `comments`
-+ `POST api/questions/id/answers/answer_id/comments` - Create a comment
-+ `PATCH api/questions/id/answers/answer_id/comments/comment_id` - Edit a comment
-+ `DELETE api/questions/id/answers/answer_id/comments/comment_id` - Delete a comment
++ `POST api/comments` - Create a comment
++ `PATCH api/comments/comment_id` - Edit a comment
++ `DELETE api/comments/comment_id` - Delete a comment
 
 ### `topics`
 + `POST api/topics` - Create a topic
