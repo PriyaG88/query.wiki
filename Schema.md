@@ -18,7 +18,7 @@ updated_at      | datetime  | not null
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-body            | string    | not null, unique
+body            | text      | not null, unique
 user_id         | string    | not null, indexed, foreign key
 topic           | string    | not null
 created_at      | datetime  | not null
