@@ -5,7 +5,7 @@
 column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
-name            | string    | not null
+username        | string    | not null
 email           | email     | not null, unique, indexed
 image_url       | string    | 
 password_digest | string    | not null
@@ -57,3 +57,11 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 id              | integer   | not null, primary key
 name            | string    | not null
+
+### 'followed topics'
+
+column name     | data type | details
+----------------|-----------|-----------------------
+id              | integer   | not null, primary key
+user_id         | integer   | not null
+topic_id        | integer   | not null
