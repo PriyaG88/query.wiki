@@ -6,7 +6,7 @@
     users: {
       1: {
         id: 1,
-        username: "Hermione Granger",
+        username: "hermione_granger1",
         image_url: "http://google.com/image_of_the_worlds_largest_library"
       }
     },
