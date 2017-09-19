@@ -29,6 +29,7 @@
 
 ### `topics`
 + `POST api/topics` - Create a topic
++ `GET api/topics/topic_id` - Show a topic
 
 ## Frontend Routes
 
