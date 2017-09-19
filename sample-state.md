@@ -17,7 +17,6 @@
       image_url: "http://google.com/image_of_the_worlds_largest_library"
       email: "Hermione@ministryofmagic.com"
     }
-    errors: []
    },
     questions: {
       1: {
@@ -49,6 +48,7 @@
         id: 1,
         name: "Magic",
       }
-    }    
+    },
+    errors: []
   }
 }
