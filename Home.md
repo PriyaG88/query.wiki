@@ -2,7 +2,7 @@ Welcome to the query wiki!
 
 # Query Proposal
 
-[Query Heroku]()
+[Query Heroku](https://query-webapp.herokuapp.com/#/)
 
 + [MVP](https://github.com/PriyaG88/query/wiki/MVP-List)
 + [Database schema](https://github.com/PriyaG88/query/wiki/Schema)
